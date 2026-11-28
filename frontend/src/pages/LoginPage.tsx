@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react';
 import { ArrowLeft, ArrowRight, Eye, EyeOff, KeyRound, LockKeyhole, Mail, ShieldCheck } from 'lucide-react';
 import { Link, Navigate, useNavigate } from 'react-router-dom';
 import { useAuth } from '../auth/AuthContext';
+import { assetPath } from '../lib/sitePaths';
 
 export function LoginPage() {
   const { authenticated, loading, login } = useAuth();
@@ -34,11 +35,11 @@ export function LoginPage() {
     <Link className="auth-back" to="/"><ArrowLeft size={17} /> Volver al sitio</Link>
     <div className="auth-layout">
       <section className="auth-story">
-        <div className="auth-story-brand"><img src="/assets/logo-dermoapp.png" alt="" /><span>Dermo<span>App</span></span></div>
+        <div className="auth-story-brand"><img src={assetPath('/assets/logo-dermoapp.png')} alt="" /><span>Dermo<span>App</span></span></div>
         <p className="auth-overline">GESTIÓN DEL CONTENIDO</p>
         <h1>La historia de DermoApp, siempre al día.</h1>
         <p>Actualiza la información, las capturas y el video de presentación desde un mismo espacio.</p>
-        <div className="auth-preview"><img src="/assets/catalogo-cliente.png" alt="Vista de la página informativa de DermoApp" /><span className="auth-preview-tag"><span /> Vista pública</span></div>
+        <div className="auth-preview"><img src={assetPath('/assets/catalogo-cliente.png')} alt="Vista de la página informativa de DermoApp" /><span className="auth-preview-tag"><span /> Vista pública</span></div>
       </section>
       <section className="auth-card" aria-labelledby="login-title">
         <div className="auth-lock-icon"><LockKeyhole size={20} /></div>

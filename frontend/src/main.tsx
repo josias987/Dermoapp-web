@@ -10,7 +10,7 @@ import './styles/gallery.css';
 import './styles/admin.css';
 
 function App() {
-  return <BrowserRouter><AuthProvider><Routes>
+  return <BrowserRouter basename={import.meta.env.BASE_URL}><AuthProvider><Routes>
     <Route path="/" element={<PublicPage />} />
     <Route path="/galeria" element={<PublicPage />} />
     <Route path="/login" element={<LoginPage />} />

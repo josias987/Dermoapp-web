@@ -2,21 +2,26 @@ import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } fr
 import { useLocation } from 'react-router-dom';
 import landingTemplate from '../templates/landing.html?raw';
 import galleryTemplate from '../templates/gallery.html?raw';
+import schema from '../content/schema.json';
+import { readSiteContent } from '../lib/supabase';
+import { resolvePublicAsset, sitePath } from '../lib/sitePaths';
 
 type Content = Record<string, string>;
 type LightboxImage = { src: string; title: string; caption: string } | null;
 
-function publicImagePath(path: string): string {
-  return path.startsWith('/') ? path : `/${path.replace(/^\/+/, '')}`;
-}
+const contentDefaults = Object.fromEntries(schema.flatMap((group) => group.fields.map((field) => [field.key, field.default]))) as Content;
 
 function renderVideo(slot: Element | null, path: string): void {
-  if (!slot || !/^\/api\/uploads\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\.(mp4|webm)$/i.test(path)) return;
+  if (!slot || !path) return;
+  const videoUrl = resolvePublicAsset(path);
+  let extension = '';
+  try { extension = new URL(videoUrl, window.location.origin).pathname.split('.').at(-1)?.toLowerCase() ?? ''; } catch { return; }
+  if (!['mp4', 'webm'].includes(extension)) return;
   const video = document.createElement('video');
   video.controls = true;
   video.preload = 'metadata';
   video.playsInline = true;
-  video.src = path;
+  video.src = videoUrl;
   slot.replaceChildren(video);
   slot.classList.add('video-slot-playing');
 }
@@ -33,10 +38,21 @@ function prepareTemplate(template: string, content: Content): string {
     const key = element.dataset.cmsImage;
     const path = key ? content[key] : undefined;
     if (!path) return;
-    const publicPath = publicImagePath(path);
+    const publicPath = resolvePublicAsset(path);
     if (element instanceof HTMLImageElement) element.src = publicPath;
     if (element instanceof HTMLButtonElement) element.dataset.image = publicPath;
     if (element instanceof HTMLLinkElement) element.href = publicPath;
+  });
+  page.querySelectorAll<HTMLElement>('[data-image]').forEach((element) => {
+    const path = element.dataset.image;
+    if (path) element.dataset.image = resolvePublicAsset(path);
+  });
+  page.querySelectorAll<HTMLElement>('[href], [src], [poster]').forEach((element) => {
+    for (const attribute of ['href', 'src', 'poster']) {
+      const value = element.getAttribute(attribute);
+      if (!value || !value.startsWith('/') || value.startsWith('//')) continue;
+      element.setAttribute(attribute, sitePath(value));
+    }
   });
   page.querySelectorAll<HTMLElement>('[data-cms-title]').forEach((element) => {
     const key = element.dataset.cmsTitle;
@@ -54,20 +70,24 @@ export function PublicPage() {
   const location = useLocation();
   const isGallery = location.pathname.startsWith('/galeria');
   const template = isGallery ? galleryTemplate : landingTemplate;
-  const [content, setContent] = useState<Content>({});
+  const [content, setContent] = useState<Content>(contentDefaults);
   const [lightbox, setLightbox] = useState<LightboxImage>(null);
   const rootRef = useRef<HTMLDivElement>(null);
   const markup = useMemo(() => prepareTemplate(template, content), [template, content]);
 
   useEffect(() => {
     document.body.classList.toggle('gallery-page', isGallery);
-    document.title = isGallery ? 'Galería de pantallas | DermoApp' : 'DermoApp | Proyecto móvil';
-    fetch('/api/content', { cache: 'no-store' })
-      .then((response) => response.ok ? response.json() : null)
-      .then((data) => { if (data?.content) setContent(data.content); })
+    void readSiteContent()
+      .then((saved) => setContent((current) => ({ ...current, ...saved })))
       .catch(() => undefined);
     return () => document.body.classList.remove('gallery-page');
   }, [isGallery]);
+
+  useEffect(() => {
+    document.title = isGallery ? content['meta.gallery.title'] : content['meta.home.title'];
+    const description = document.querySelector<HTMLMetaElement>('meta[name="description"]');
+    if (!isGallery && description && content['meta.home.description']) description.content = content['meta.home.description'];
+  }, [content, isGallery]);
 
   useEffect(() => {
     const revealItems = rootRef.current?.querySelectorAll<HTMLElement>('[data-reveal]');
