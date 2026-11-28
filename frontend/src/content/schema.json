@@ -678,29 +678,47 @@
         "key": "demo.title",
         "label": "Título de demostración",
         "type": "text",
-        "default": "Una mirada al flujo completo."
+        "default": "Dos recorridos, una experiencia completa."
       },
       {
         "key": "demo.description",
-        "label": "Descripción del video",
+        "label": "Presentación de los videos",
         "type": "textarea",
-        "default": "Agregar aquí el video explicativo: inicio de sesión, recorrido por las funciones del cliente y demostración del panel administrador."
+        "default": "Conoce DermoApp desde dos perspectivas: el recorrido del cliente al realizar un pedido y las herramientas que usa el administrador para gestionar la tienda."
       },
       {
-        "key": "demo.placeholder.title",
-        "label": "Texto del recuadro de video",
+        "key": "demo.user.title",
+        "label": "Título · recorrido del usuario",
         "type": "text",
-        "default": "Video demostrativo"
+        "default": "Flujo del usuario"
       },
       {
-        "key": "demo.placeholder.description",
-        "label": "Nota si todavía no hay video",
+        "key": "demo.user.description",
+        "label": "Descripción · recorrido del usuario",
+        "type": "textarea",
+        "default": "Inicio de sesión, exploración del catálogo, selección de productos y confirmación del pedido."
+      },
+      {
+        "key": "demo.video.user",
+        "label": "Video · flujo del usuario",
+        "type": "video",
+        "default": ""
+      },
+      {
+        "key": "demo.admin.title",
+        "label": "Título · recorrido del administrador",
         "type": "text",
-        "default": "Enlace pendiente de agregar por el autor antes de publicar"
+        "default": "Gestión administrativa"
       },
       {
-        "key": "demo.video",
-        "label": "Video demostrativo · archivo local",
+        "key": "demo.admin.description",
+        "label": "Descripción · recorrido del administrador",
+        "type": "textarea",
+        "default": "Resumen de ventas, seguimiento de pedidos y control del catálogo y del inventario."
+      },
+      {
+        "key": "demo.video.admin",
+        "label": "Video · flujo del administrador",
         "type": "video",
         "default": ""
       },

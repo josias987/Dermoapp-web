@@ -7,7 +7,7 @@ Landing page académica creada con React y Vite. La web pública y el panel `/lo
 - `/` — presentación pública del proyecto.
 - `/galeria` — pantallas del prototipo; la ampliación se muestra dentro de la página.
 - `/login` — acceso privado del administrador, sin enlace en la portada.
-- `/admin` — edición de textos, capturas y video.
+- `/admin` — edición de textos, capturas y videos de usuario y administración.
 
 ## Publicar con GitHub Pages y Supabase
 
@@ -64,10 +64,10 @@ npm run build
 El panel obtiene sus campos predeterminados del esquema incluido en `frontend/src/content/schema.json`. Los cambios de texto se guardan en `public.site_content`; los archivos se suben al bucket `site-media` y sus URL públicas se guardan como contenido.
 
 - Imágenes: JPG, PNG o WebP, máximo 8 MB cada una.
-- Video: MP4 o WebM, máximo 50 MB.
+- Videos de demostración: un archivo para el flujo del usuario y otro para el administrador; MP4 o WebM, máximo 50 MB cada uno.
 - Acceso administrador: usuario creado manualmente en Supabase Auth y autorizado en `public.site_admins`.
 
-Recomendación para el video: exportarlo en MP4/H.264 y comprimirlo para mantenerlo por debajo del límite y cargarlo rápido.
+Recomendación para los videos: exportarlos en MP4/H.264 y comprimirlos para mantener cada archivo por debajo del límite y facilitar la reproducción.
 
 ## Estructura
 

@@ -3,6 +3,7 @@ import { ArrowUpRight, Check, ChevronRight, FileImage, LayoutDashboard, LoaderCi
 import { Navigate } from 'react-router-dom';
 import { useAuth } from '../auth/AuthContext';
 import schema from '../content/schema.json';
+import { mergeSiteContent } from '../content/siteContent';
 import { readSiteContent, saveSiteContent, supabase } from '../lib/supabase';
 import { assetPath, resolvePublicAsset, sitePath } from '../lib/sitePaths';
 
@@ -22,10 +23,9 @@ export function AdminPage() {
 
   useEffect(() => {
     if (!authenticated) return;
-    const defaults = Object.fromEntries(schema.flatMap((group) => group.fields.map((field) => [field.key, field.default]))) as Record<string, string>;
     readSiteContent()
       .then((saved) => {
-        const merged = { ...defaults, ...saved };
+        const merged = mergeSiteContent(saved);
         setEditor({ groups: schema as Group[], content: merged });
         setContent(merged);
       })
@@ -126,7 +126,7 @@ export function AdminPage() {
               {content[field.key] && /\.(mp4|webm)(?:\?|$)/i.test(content[field.key])
                 ? <video className="cms-video-preview" src={resolvePublicAsset(content[field.key])} controls preload="metadata" />
                 : <div className="cms-video-empty"><Video size={28} /><span>No hay un video cargado</span></div>}
-              <span className="cms-upload-row"><span>{uploadingKey === field.key ? 'Subiendo video…' : 'MP4 o WebM · hasta 50 MB'}</span><span className="cms-upload-button"><Upload size={14} /> Subir video<input type="file" accept="video/mp4,video/webm,.mp4,.webm" aria-label="Subir video demostrativo" disabled={uploadingKey === field.key} onChange={(event) => { void handleAssetUpload(field, event.currentTarget.files?.[0]); event.currentTarget.value = ''; }} /></span></span>
+              <span className="cms-upload-row"><span>{uploadingKey === field.key ? 'Subiendo video…' : 'MP4 o WebM · hasta 50 MB'}</span><span className="cms-upload-button"><Upload size={14} /> Subir video<input type="file" accept="video/mp4,video/webm,.mp4,.webm" aria-label={`Subir ${field.label}`} disabled={uploadingKey === field.key} onChange={(event) => { void handleAssetUpload(field, event.currentTarget.files?.[0]); event.currentTarget.value = ''; }} /></span></span>
             </> : field.type === 'textarea' ? <textarea value={content[field.key] ?? field.default} maxLength={6000} rows={4} onChange={(event) => setContent((current) => ({ ...current, [field.key]: event.target.value }))} /> : <input type="text" value={content[field.key] ?? field.default} maxLength={6000} onChange={(event) => setContent((current) => ({ ...current, [field.key]: event.target.value }))} />}
           </label>)}</div>
         </section>)}

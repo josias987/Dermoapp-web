@@ -2,14 +2,12 @@ import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } fr
 import { useLocation } from 'react-router-dom';
 import landingTemplate from '../templates/landing.html?raw';
 import galleryTemplate from '../templates/gallery.html?raw';
-import schema from '../content/schema.json';
+import { mergeSiteContent, siteContentDefaults } from '../content/siteContent';
 import { readSiteContent } from '../lib/supabase';
 import { resolvePublicAsset, sitePath } from '../lib/sitePaths';
 
 type Content = Record<string, string>;
 type LightboxImage = { src: string; title: string; caption: string } | null;
-
-const contentDefaults = Object.fromEntries(schema.flatMap((group) => group.fields.map((field) => [field.key, field.default]))) as Content;
 
 function renderVideo(slot: Element | null, path: string): void {
   if (!slot || !path) return;
@@ -62,7 +60,9 @@ function prepareTemplate(template: string, content: Content): string {
     const key = element.dataset.cmsCaption;
     if (key && content[key]) element.dataset.caption = content[key];
   });
-  renderVideo(page.querySelector('#demo-video'), content['demo.video'] ?? '');
+  // Conserva el video anterior como recorrido de usuario hasta que se carguen los dos nuevos.
+  renderVideo(page.querySelector('#demo-video-user'), content['demo.video.user'] || content['demo.video'] || '');
+  renderVideo(page.querySelector('#demo-video-admin'), content['demo.video.admin'] ?? '');
   return page.body.innerHTML;
 }
 
@@ -70,7 +70,7 @@ export function PublicPage() {
   const location = useLocation();
   const isGallery = location.pathname.startsWith('/galeria');
   const template = isGallery ? galleryTemplate : landingTemplate;
-  const [content, setContent] = useState<Content>(contentDefaults);
+  const [content, setContent] = useState<Content>(siteContentDefaults);
   const [lightbox, setLightbox] = useState<LightboxImage>(null);
   const rootRef = useRef<HTMLDivElement>(null);
   const markup = useMemo(() => prepareTemplate(template, content), [template, content]);
@@ -78,7 +78,7 @@ export function PublicPage() {
   useEffect(() => {
     document.body.classList.toggle('gallery-page', isGallery);
     void readSiteContent()
-      .then((saved) => setContent((current) => ({ ...current, ...saved })))
+      .then((saved) => setContent((current) => ({ ...current, ...mergeSiteContent(saved) })))
       .catch(() => undefined);
     return () => document.body.classList.remove('gallery-page');
   }, [isGallery]);
