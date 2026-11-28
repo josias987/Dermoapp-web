@@ -1,0 +1,11 @@
+Options -Indexes
+RewriteEngine On
+
+# Rutas breves para las pantallas privadas del CMS.
+RewriteRule ^login/?$ login.php [L,QSA]
+RewriteRule ^admin/?$ admin/index.php [L,QSA]
+RewriteRule ^api/content/?$ api/content.php [L,QSA]
+
+<FilesMatch "^(config\.php|config\.local\.php|config\.example\.php|cms-schema\.php)$">
+  Require all denied
+</FilesMatch>

@@ -1,0 +1,267 @@
+
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#inicio" aria-label="DermoApp, inicio">
+          <img src="/assets/logo-dermoapp.png" data-cms-image="image.logo" alt="" width="42" height="42" />
+          <span>Dermo<span class="brand-accent">App</span></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Abrir menú</span>
+          <span></span><span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+          <a href="#proyecto">Proyecto</a>
+          <a href="#funciones">Funciones</a>
+          <a href="#arquitectura">Arquitectura</a>
+          <a href="#evidencias">Galería</a>
+          <a class="nav-cta" href="#demo">Ver demostración <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="hero section" id="inicio">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> <span data-cms-text="hero.eyebrow">Proyecto académico · Aplicación Android</span></p>
+            <h1><span data-cms-text="hero.title.before">Una forma más clara de</span> <em data-cms-text="hero.title.highlight">consultar, pedir</em> <span data-cms-text="hero.title.after">y gestionar productos.</span></h1>
+            <p class="hero-lead" data-cms-text="hero.description">
+              DermoApp reúne el catálogo, los pedidos y herramientas de inventario en un prototipo móvil
+              pensado para el contexto de una empresa de dermocosmética.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#funciones">Explorar el proyecto <span aria-hidden="true">↓</span></a>
+              <a class="button button-quiet" href="#demo"><span class="play-icon" aria-hidden="true">▶</span> Ver demostración</a>
+            </div>
+            <div class="hero-meta">
+              <span class="meta-line"></span>
+              <span>Prototipo funcional en desarrollo</span>
+              <span class="meta-separator">·</span>
+              <span>Android</span>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Capturas de la aplicación DermoApp">
+            <div class="visual-glow"></div>
+            <div class="floating-note note-top"><span class="note-icon note-icon-check">✓</span><span><b>Pedidos</b><small>Seguimiento por estado</small></span></div>
+            <button class="phone-flip" type="button" data-phone-flip aria-pressed="false" aria-label="Girar el teléfono para mostrar otra pantalla">
+              <span class="phone-flip-inner">
+                <span class="phone-flip-face phone-flip-front">
+                  <span class="phone-frame"><span class="phone-screen">
+                    <img src="/assets/catalogo-cliente.png" data-cms-image="image.hero" alt="" />
+                  </span></span>
+                </span>
+                <span class="phone-flip-face phone-flip-back" aria-hidden="true">
+                  <span class="phone-frame"><span class="phone-screen">
+                    <img src="/assets/catalogo-scroll.png" data-cms-image="image.catalog-scroll" alt="" />
+                  </span></span>
+                </span>
+              </span>
+            </button>
+            <div class="floating-note note-bottom"><span class="note-icon note-icon-map">⌖</span><span><b>Entrega o recojo</b><small>Elige cómo recibir tu pedido</small></span></div>
+            <p class="visual-caption" data-cms-text="hero.caption">Captura real del prototipo · Android</p>
+          </div>
+        </div>
+        <div class="hero-curve" aria-hidden="true"></div>
+      </section>
+
+      <section class="trust-strip" aria-label="Tecnologías principales">
+        <div class="container trust-inner">
+          <span>Construida para móvil</span><i></i><span>Kotlin · Android</span><i></i><span>Supabase</span><i></i><span>Google Maps</span>
+        </div>
+      </section>
+
+      <section class="section section-about" id="proyecto">
+        <div class="container about-grid">
+          <div class="section-intro">
+            <p class="eyebrow">01 — El proyecto</p>
+            <h2 data-cms-text="about.title">Del proceso diario a una experiencia móvil conectada.</h2>
+          </div>
+          <div class="about-copy">
+            <p class="large-copy" data-cms-text="about.lead">DermoApp es un prototipo funcional Android para el proceso de recepción de pedidos y actualización de stock en una empresa del sector dermocosmético.</p>
+            <p data-cms-text="about.description">La necesidad identificada es ofrecer un canal móvil para que los clientes consulten productos y registren pedidos, mientras el administrador revisa su atención y mantiene actualizadas las existencias. El impacto en tiempos o errores de la operación real todavía no se ha medido.</p>
+            <div class="objective-card">
+              <span class="objective-mark">✳</span>
+              <div><span class="card-label">Objetivo del proyecto</span><p data-cms-text="about.objective">Desarrollar y validar un prototipo donde el cliente consulte el catálogo y registre pedidos, y el administrador gestione pedidos, productos y existencias mediante Supabase.</p></div>
+            </div>
+            <p class="small-note">Esta versión pública omite el nombre de la empresa y datos internos; el informe académico conserva el detalle del proyecto.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-features" id="funciones">
+        <div class="container">
+          <div class="section-heading section-heading-center">
+            <p class="eyebrow" data-cms-text="features.eyebrow">02 — Funcionalidades</p>
+            <h2 data-cms-text="features.title">Dos roles. Un mismo proceso.</h2>
+            <p data-cms-text="features.description">La aplicación organiza la experiencia según las tareas del cliente y del administrador.</p>
+          </div>
+
+          <div class="role-grid">
+            <article class="role-card role-client" data-reveal>
+              <div class="role-top"><span class="role-icon">♡</span><span class="role-label">01 / EXPERIENCIA DE COMPRA</span></div>
+              <h3 data-cms-text="features.client.title">Para el cliente</h3>
+              <p data-cms-text="features.client.intro">Explorar productos y preparar un pedido desde el teléfono.</p>
+              <ul class="feature-list">
+                <li><span>01</span> <span data-cms-text="features.client.1">Crear cuenta e iniciar sesión, incluido Google en modo de prueba</span></li>
+                <li><span>02</span> <span data-cms-text="features.client.2">Buscar y explorar el catálogo por categorías</span></li>
+                <li><span>03</span> <span data-cms-text="features.client.3">Revisar el carrito y elegir delivery o recojo</span></li>
+                <li><span>04</span> <span data-cms-text="features.client.4">Consultar pedidos y actualizar sus datos, correo, contraseña y foto de perfil</span></li>
+              </ul>
+              <div class="role-foot"><span class="status-dot"></span> <span data-cms-text="features.client.foot">Catálogo · Carrito · Pedidos · Perfil</span></div>
+            </article>
+
+            <article class="role-card role-admin" data-reveal>
+              <div class="role-top"><span class="role-icon">◈</span><span class="role-label">02 / GESTIÓN DEL NEGOCIO</span></div>
+              <h3 data-cms-text="features.admin.title">Para el administrador</h3>
+              <p data-cms-text="features.admin.intro">Revisar la operación del prototipo desde las herramientas administrativas.</p>
+              <ul class="feature-list">
+                <li><span>01</span> <span data-cms-text="features.admin.1">Gestionar productos y existencias</span></li>
+                <li><span>02</span> <span data-cms-text="features.admin.2">Revisar pedidos y actualizar su estado</span></li>
+                <li><span>03</span> <span data-cms-text="features.admin.3">Consultar indicadores de inventario</span></li>
+                <li><span>04</span> <span data-cms-text="features.admin.4">Revisar clientes e información de ingresos</span></li>
+              </ul>
+              <div class="role-foot"><span class="status-dot"></span> <span data-cms-text="features.admin.foot">Resumen · Productos · Pedidos · Ingresos</span></div>
+            </article>
+          </div>
+
+          <div class="process-band" data-reveal>
+            <div class="process-label"><span class="eyebrow" data-cms-text="process.label">FLUJO PRINCIPAL</span><b data-cms-text="process.title">Del catálogo al seguimiento</b></div>
+            <div class="process-step"><span>1</span><b data-cms-text="process.1.title">Consultar</b><small data-cms-text="process.1.description">Catálogo y disponibilidad</small></div>
+            <div class="process-arrow" aria-hidden="true">→</div>
+            <div class="process-step"><span>2</span><b data-cms-text="process.2.title">Registrar</b><small data-cms-text="process.2.description">Pedido y validación de stock</small></div>
+            <div class="process-arrow" aria-hidden="true">→</div>
+            <div class="process-step"><span>3</span><b data-cms-text="process.3.title">Atender</b><small data-cms-text="process.3.description">Administrador actualiza estado</small></div>
+            <div class="process-arrow" aria-hidden="true">→</div>
+            <div class="process-step"><span>4</span><b data-cms-text="process.4.title">Actualizar</b><small data-cms-text="process.4.description">Cancelación válida repone stock</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-architecture" id="arquitectura">
+        <div class="container">
+          <div class="architecture-heading">
+            <div data-reveal><p class="eyebrow" data-cms-text="architecture.eyebrow">03 — Arquitectura</p><h2 data-cms-text="architecture.title">Así se organiza y recorre la información.</h2></div>
+            <p data-reveal data-cms-text="architecture.description">DermoApp separa pantallas, modelos y acceso a datos. La interfaz no consulta directamente las tablas: las operaciones pasan por el dominio y los repositorios antes de llegar a Supabase.</p>
+          </div>
+
+          <div class="architecture-flow">
+            <article class="architecture-card" data-reveal><span class="arch-number">01</span><span class="arch-icon">▣</span><h3 data-cms-text="architecture.presentation.title">Presentación</h3><p data-cms-text="architecture.presentation.description">Activities muestran el catálogo, carrito, perfil, pedidos y panel de administración; capturan acciones y presentan respuestas.</p><div class="layer-tags"><code>ui/auth</code><code>ui/cliente</code><code>ui/admin</code><code>ui/adapter</code></div><small>Kotlin · XML · Android</small></article>
+            <span class="arch-connector" aria-hidden="true">→</span>
+            <article class="architecture-card" data-reveal><span class="arch-number">02</span><span class="arch-icon">◇</span><h3 data-cms-text="architecture.domain.title">Dominio</h3><p data-cms-text="architecture.domain.description">Define entidades como Producto, Pedido, Cliente e Ingreso, y las operaciones que la app necesita, sin depender de Supabase.</p><div class="layer-tags"><code>domain/model</code><code>domain/usecase</code><code>domain/repository</code></div><small>Modelos · Casos de uso · Contratos</small></article>
+            <span class="arch-connector" aria-hidden="true">→</span>
+            <article class="architecture-card" data-reveal><span class="arch-number">03</span><span class="arch-icon">⇄</span><h3 data-cms-text="architecture.data.title">Datos</h3><p data-cms-text="architecture.data.description">El repositorio implementa los contratos, obtiene o envía datos y convierte los DTO recibidos en modelos del dominio.</p><div class="layer-tags"><code>SupabaseDermoRepository</code><code>RemoteDataSource</code><code>DTO</code></div><small>Consultas · Mapeo · Persistencia</small></article>
+            <span class="arch-connector" aria-hidden="true">→</span>
+            <article class="architecture-card arch-card-services" data-reveal><span class="arch-number">04</span><span class="arch-icon">☁</span><h3 data-cms-text="architecture.services.title">Servicios</h3><p data-cms-text="architecture.services.description">Supabase autentica y persiste; Google Maps permite seleccionar visualmente el punto de entrega.</p><div class="layer-tags"><code>Auth</code><code>PostgreSQL</code><code>Storage</code><code>Maps SDK</code></div><small>Servicios externos</small></article>
+          </div>
+
+          <div class="architecture-support" data-reveal>
+            <article><span class="support-icon">⚙</span><div><h3 data-cms-text="architecture.support.title">Composición y utilidades compartidas</h3><p data-cms-text="architecture.support.description"><code>di/AppContainer</code> inicializa Supabase y conecta manualmente los casos de uso con sus repositorios. <code>core</code> concentra funciones comunes, como compresión de imágenes, carrito, fechas, diálogos y ubicación fija de recojo.</p></div></article>
+            <article><span class="support-icon support-icon-storage">▧</span><div><h3 data-cms-text="architecture.storage.title">Imágenes separadas de los registros</h3><p data-cms-text="architecture.storage.description">Las imágenes se comprimen como JPEG y se suben a Storage. La base de datos conserva su ruta o URL; las imágenes Base64 antiguas se mantienen solo para completar su migración.</p></div></article>
+          </div>
+
+          <div class="data-flow-panel" data-reveal>
+            <div class="data-flow-heading"><div><span class="card-label">EJEMPLO DE EXTREMO A EXTREMO</span><h3 data-cms-text="architecture.flow.title">Qué ocurre al confirmar un pedido</h3></div><p data-cms-text="architecture.flow.description">El stock se valida otra vez en el backend justo al registrar la compra.</p></div>
+            <div class="data-flow-steps">
+              <div class="data-flow-step"><span>01</span><b>Carrito</b><small>La pantalla reúne productos, cantidades y entrega.</small></div>
+              <span class="data-flow-arrow" aria-hidden="true">→</span>
+              <div class="data-flow-step"><span>02</span><b>Dominio</b><small><code>DermoUseCases</code> usa el contrato <code>DermoRepository</code>.</small></div>
+              <span class="data-flow-arrow" aria-hidden="true">→</span>
+              <div class="data-flow-step"><span>03</span><b>Datos</b><small>El repositorio solicita la operación remota.</small></div>
+              <span class="data-flow-arrow" aria-hidden="true">→</span>
+              <div class="data-flow-step"><span>04</span><b>Supabase</b><small><code>create_order</code> valida stock, registra y descuenta.</small></div>
+            </div>
+            <p class="data-flow-foot" data-cms-text="architecture.flow.detail"><b>Control en PostgreSQL:</b> la función bloquea el producto mientras valida su existencia; la cancelación permitida repone las unidades. Las políticas RLS limitan el acceso a los registros según el usuario y su rol.</p>
+          </div>
+
+          <div class="service-chips"><span><i class="chip-dot chip-green"></i> Supabase Auth</span><span><i class="chip-dot chip-blue"></i> PostgreSQL · RLS</span><span><i class="chip-dot chip-teal"></i> RPC · reglas de pedido</span><span><i class="chip-dot chip-teal"></i> Storage · imágenes</span><span><i class="chip-dot chip-red"></i> Google Maps SDK</span></div>
+          <p class="architecture-note">Resumen basado en la estructura actual de paquetes y las operaciones implementadas en la app y su esquema Supabase.</p>
+        </div>
+      </section>
+
+      <section class="section section-evidence" id="evidencias">
+        <div class="container">
+          <div class="section-heading evidence-heading">
+              <div><p class="eyebrow" data-cms-text="gallery.eyebrow">04 — Evidencias del prototipo</p><h2 data-cms-text="gallery.title">La aplicación, en sus pantallas.</h2></div>
+              <p data-cms-text="gallery.description">Una selección de pantallas reales del prototipo. Abre la galería para ver la descripción de cada función.</p>
+          </div>
+
+          <div class="screen-tour" data-reveal>
+            <div class="screen-tour-heading">
+              <div><span class="preview-tag">RECORRIDO VISUAL</span><h3>Explora la app por dentro</h3></div>
+              <div class="carousel-controls" aria-label="Controles del recorrido">
+                <button type="button" data-carousel-direction="-1" aria-label="Pantallas anteriores" aria-controls="gallery-carousel">←</button>
+                <button type="button" data-carousel-direction="1" aria-label="Pantallas siguientes" aria-controls="gallery-carousel">→</button>
+              </div>
+            </div>
+            <div class="gallery-preview-grid" id="gallery-carousel" role="region" aria-label="Pantallas destacadas de DermoApp" tabindex="0">
+              <article class="gallery-preview">
+                <a class="preview-image" href="/galeria#catalogo" aria-label="Ver captura del catálogo en la galería"><img src="/assets/catalogo-cliente.png" data-cms-image="image.catalog" alt="Catálogo de productos en DermoApp" loading="lazy" /></a>
+                <div class="preview-copy"><span class="preview-tag">01 · CLIENTE</span><h3>Catálogo</h3><p>Búsqueda, categorías, precios y disponibilidad.</p></div>
+              </article>
+              <article class="gallery-preview">
+                <a class="preview-image" href="/galeria#carrito" aria-label="Ver captura del carrito en la galería"><img src="/assets/carrito-productos.png" data-cms-image="image.cart" alt="Carrito con cantidades y precios de demostración" loading="lazy" /></a>
+                <div class="preview-copy"><span class="preview-tag">02 · COMPRA</span><h3>Revisión del pedido</h3><p>Cantidades, stock, precio y subtotal.</p></div>
+              </article>
+              <article class="gallery-preview">
+                <a class="preview-image" href="/galeria#ubicacion" aria-label="Ver captura del mapa de entrega en la galería"><img src="/assets/selector-ubicacion.png" data-cms-image="image.location" alt="Mapa de selección manual del punto de entrega" loading="lazy" /></a>
+                <div class="preview-copy"><span class="preview-tag">03 · DELIVERY</span><h3>Ubicación en mapa</h3><p>El cliente marca el punto de entrega.</p></div>
+              </article>
+              <article class="gallery-preview">
+                <a class="preview-image" href="/galeria#perfil-datos" aria-label="Ver captura del perfil en la galería"><img src="/assets/perfil-datos-demo.png" data-cms-image="image.profile" alt="Perfil de cliente con información de demostración" loading="lazy" /></a>
+                <div class="preview-copy"><span class="preview-tag">04 · CUENTA</span><h3>Perfil del cliente</h3><p>Datos personales y resumen de pedidos.</p></div>
+              </article>
+              <article class="gallery-preview">
+                <a class="preview-image" href="/galeria#dashboard" aria-label="Ver dashboard administrativo en la galería"><img src="/assets/dashboard-admin.png" data-cms-image="image.dashboard" alt="Panel administrativo con indicadores de demostración" loading="lazy" /></a>
+                <div class="preview-copy"><span class="preview-tag">05 · ADMINISTRACIÓN</span><h3>Resumen de tienda</h3><p>Ventas, pedidos e indicadores del inventario.</p></div>
+              </article>
+              <article class="gallery-preview">
+                <a class="preview-image" href="/galeria#inventario" aria-label="Ver captura del inventario en la galería"><img src="/assets/inventario-admin.png" data-cms-image="image.inventory" alt="Panel de inventario con productos de demostración" loading="lazy" /></a>
+                <div class="preview-copy"><span class="preview-tag">06 · INVENTARIO</span><h3>Stock por revisar</h3><p>Productos bajos o agotados destacados.</p></div>
+              </article>
+            </div>
+            <p class="carousel-hint"><span aria-hidden="true">↔</span> Desliza o usa las flechas para recorrer las pantallas</p>
+          </div>
+          <div class="gallery-action"><a class="button button-outline" href="/galeria">Ver todas las capturas <span aria-hidden="true">→</span></a></div>
+          <p class="evidence-warning"><span>!</span> <span data-cms-text="gallery.note">La galería incluye los módulos de cliente y administración; los identificadores personales y la dirección se sustituyeron por valores genéricos.</span></p>
+        </div>
+      </section>
+
+      <section class="section section-demo" id="demo">
+        <div class="container demo-panel">
+          <div class="demo-decoration" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="demo-copy"><p class="eyebrow" data-cms-text="demo.eyebrow">05 — Demostración</p><h2 data-cms-text="demo.title">Una mirada al flujo completo.</h2><p data-cms-text="demo.description">Agregar aquí el video explicativo: inicio de sesión, recorrido por las funciones del cliente y demostración del panel administrador.</p></div>
+          <div class="video-slot" id="demo-video"><span class="video-play">▶</span><b data-cms-text="demo.placeholder.title">Video demostrativo</b><small data-cms-text="demo.placeholder.description">Enlace pendiente de agregar por el autor antes de publicar</small></div>
+        </div>
+      </section>
+
+      <section class="section section-scope" id="alcance">
+        <div class="container">
+          <div class="scope-heading">
+            <div data-reveal><p class="eyebrow" data-cms-text="status.eyebrow">06 — Estado del proyecto</p><h2 data-cms-text="status.title">Qué está construido y qué falta validar.</h2></div>
+              <p data-reveal data-cms-text="status.description">DermoApp ya permite recorrer los flujos principales en el prototipo. El equipo completó las pruebas no funcionales y reporta resultados satisfactorios; el impacto en una operación real aún no se ha medido.</p>
+          </div>
+          <div class="project-status-grid">
+              <article class="project-status-card status-implemented" data-reveal><div class="status-card-top"><span>01 · IMPLEMENTADO</span><i>✓</i></div><h3>Experiencia del cliente</h3><p data-cms-text="status.client">Registro e inicio de sesión; catálogo con búsqueda y categorías; carrito; selección de delivery o recojo; mapa para marcar el punto; pedidos; perfil editable, cambio de correo y contraseña, y foto de perfil.</p></article>
+              <article class="project-status-card status-implemented" data-reveal><div class="status-card-top"><span>02 · IMPLEMENTADO</span><i>✓</i></div><h3>Herramientas administrativas</h3><p data-cms-text="status.admin">Dashboard con indicadores; gestión de productos y existencias; pedidos y actualización de estados; consulta de clientes e historial de ingresos de mercadería.</p></article>
+              <article class="project-status-card status-tested" data-reveal><div class="status-card-top"><span>03 · PRUEBAS APROBADAS</span><i>✓</i></div><h3>Pruebas no funcionales</h3><p data-cms-text="status.tests">El equipo completó las verificaciones previstas y reporta que la app respondió correctamente en estos escenarios:</p><ul class="test-checks"><li>Rotación</li><li>Conectividad</li><li>Tamaños de pantalla</li><li>Permisos</li><li>Instalación limpia</li><li>Carga y fluidez</li></ul><small class="test-note">Google OAuth continúa en modo de prueba.</small></article>
+              <article class="project-status-card status-next" data-reveal><div class="status-card-top"><span>04 · SIGUIENTE ALCANCE</span><i>i</i></div><h3>Funciones no incluidas</h3><p data-cms-text="status.scope">No hay cobro integrado con tarjeta, emisión de comprobantes electrónicos, conexión con ERP/SUNAT ni cobertura geográfica configurada. El ahorro de tiempo y la reducción de errores tampoco se han medido con la empresa.</p></article>
+          </div>
+            <p class="status-disclaimer" data-reveal data-cms-text="status.note">Las cifras visibles en las capturas corresponden a datos de demostración. Este estado describe el prototipo académico y no afirma resultados de operación comercial.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand footer-brand" href="#inicio"><img src="/assets/logo-dermoapp.png" data-cms-image="image.logo" alt="" width="38" height="38" /><span>Dermo<span class="brand-accent">App</span></span></a>
+        <p><span data-cms-text="footer.author">Samuel Villacorta Meza</span><br /><span data-cms-text="footer.course">Programación Móvil · Universidad de Ciencias y Humanidades (UCH)</span></p>
+        <a class="back-top" href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="container footer-bottom"><span>© <span id="current-year">2026</span> DermoApp · Prototipo académico</span><span>Información pública del proyecto</span></div>
+    </footer>
+  

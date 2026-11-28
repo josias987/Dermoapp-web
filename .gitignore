@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+config.local.php
+backend/uploads/*
+!backend/uploads/.gitkeep
+legacy/php-cms/config.php
