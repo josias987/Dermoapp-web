@@ -105,13 +105,13 @@
         "key": "features.title",
         "label": "Título de la sección",
         "type": "text",
-        "default": "Dos roles. Un mismo proceso."
+        "default": "Tres roles. Un mismo proceso."
       },
       {
         "key": "features.description",
         "label": "Descripción",
         "type": "textarea",
-        "default": "La aplicación organiza la experiencia según las tareas del cliente y del administrador."
+        "default": "La aplicación organiza las tareas de clientes, ventas y administración con permisos distintos."
       },
       {
         "key": "features.client.title",
@@ -391,7 +391,7 @@
         "key": "gallery.page.description",
         "label": "Página de galería · introducción",
         "type": "textarea",
-        "default": "Capturas reales de los módulos de cliente y administración. Selecciona “Ampliar captura” para verla aquí mismo, sin abrir otra pestaña."
+        "default": "Capturas de cliente, ventas y administración. Selecciona “Ampliar captura” para verla aquí mismo, sin abrir otra pestaña."
       },
       {
         "key": "gallery.eyebrow",
@@ -415,7 +415,7 @@
         "key": "gallery.note",
         "label": "Nota bajo las capturas",
         "type": "textarea",
-        "default": "La galería incluye los módulos de cliente y administración; los identificadores personales y la dirección se sustituyeron por valores genéricos."
+        "default": "La galería incluye pantallas de cliente, ventas y administración. Los datos personales visibles se reemplazaron por valores de demostración. Las fechas de vencimiento requieren registro por el administrador."
       },
       {
         "key": "gallery.catalog.title",
@@ -574,6 +574,90 @@
         "default": "El historial permite revisar movimientos de entrada, producto, proveedor y unidades recibidas."
       },
       {
+        "key": "gallery.order-catalog.title",
+        "label": "Registro de pedido · catálogo",
+        "type": "text",
+        "default": "Selección de productos para un pedido"
+      },
+      {
+        "key": "gallery.order-catalog.description",
+        "label": "Registro de pedido · descripción",
+        "type": "textarea",
+        "default": "El módulo permite buscar y filtrar productos, escoger cantidades y revisar el resumen antes de guardar."
+      },
+      {
+        "key": "gallery.order-map.title",
+        "label": "Registro de pedido · ubicación",
+        "type": "text",
+        "default": "Ubicación de entrega en el mapa"
+      },
+      {
+        "key": "gallery.order-map.description",
+        "label": "Registro de pedido · ubicación · descripción",
+        "type": "textarea",
+        "default": "El personal marca el punto de entrega desde el mapa y puede complementar la ubicación con una referencia."
+      },
+      {
+        "key": "gallery.inventory-products.title",
+        "label": "Inventario · vista de productos",
+        "type": "text",
+        "default": "Inventario visual y filtros"
+      },
+      {
+        "key": "gallery.inventory-products.description",
+        "label": "Inventario · vista de productos · descripción",
+        "type": "textarea",
+        "default": "La lista muestra imágenes de productos, disponibilidad y filtros por vencimiento. La captura refleja que aún no hay fechas registradas."
+      },
+      {
+        "key": "gallery.expiry.title",
+        "label": "Vencimiento · título",
+        "type": "text",
+        "default": "Vencimiento registrado por producto"
+      },
+      {
+        "key": "gallery.expiry.description",
+        "label": "Vencimiento · descripción",
+        "type": "textarea",
+        "default": "El administrador puede guardar la fecha de vencimiento asociada a cada producto; el seguimiento se mantiene fuera de la vista del comprador."
+      },
+      {
+        "key": "gallery.movements.title",
+        "label": "Movimientos · título",
+        "type": "text",
+        "default": "Movimientos de inventario"
+      },
+      {
+        "key": "gallery.movements.description",
+        "label": "Movimientos · descripción",
+        "type": "textarea",
+        "default": "Consultar las entradas, salidas y ajustes registrados para entender los cambios en las existencias."
+      },
+      {
+        "key": "gallery.audit.title",
+        "label": "Auditoría · título",
+        "type": "text",
+        "default": "Auditoría de acciones"
+      },
+      {
+        "key": "gallery.audit.description",
+        "label": "Auditoría · descripción",
+        "type": "textarea",
+        "default": "La sección permite revisar las acciones administrativas registradas y cuándo ocurrieron."
+      },
+      {
+        "key": "gallery.reports.title",
+        "label": "Reportes · título",
+        "type": "text",
+        "default": "Reportes y exportación CSV"
+      },
+      {
+        "key": "gallery.reports.description",
+        "label": "Reportes · descripción",
+        "type": "textarea",
+        "default": "Filtrar los registros por fechas, estado, producto u origen y descargar el resumen para un análisis posterior."
+      },
+      {
         "key": "image.logo",
         "label": "Marca · Logo de DermoApp",
         "type": "image",
@@ -662,6 +746,48 @@
         "label": "Galería · Ingresos de mercadería",
         "type": "image",
         "default": "assets/ingresos-demo.png"
+      },
+      {
+        "key": "image.order-catalog",
+        "label": "Galería · Registro de pedido desde catálogo",
+        "type": "image",
+        "default": "assets/pedido-catalogo-admin.jpg"
+      },
+      {
+        "key": "image.order-map",
+        "label": "Galería · Ubicación de entrega del pedido",
+        "type": "image",
+        "default": "assets/pedido-mapa-admin.jpg"
+      },
+      {
+        "key": "image.inventory-products",
+        "label": "Galería · Inventario visual",
+        "type": "image",
+        "default": "assets/inventario-productos.jpg"
+      },
+      {
+        "key": "image.expiry",
+        "label": "Galería · Vencimiento por producto",
+        "type": "image",
+        "default": "assets/inventario-vencimiento.jpg"
+      },
+      {
+        "key": "image.movements",
+        "label": "Galería · Movimientos de inventario",
+        "type": "image",
+        "default": "assets/inventario-movimientos.jpg"
+      },
+      {
+        "key": "image.audit",
+        "label": "Galería · Auditoría",
+        "type": "image",
+        "default": "assets/auditoria-admin.jpg"
+      },
+      {
+        "key": "image.reports",
+        "label": "Galería · Reportes",
+        "type": "image",
+        "default": "assets/reportes-admin.jpg"
       }
     ]
   },
@@ -767,7 +893,7 @@
         "key": "status.admin",
         "label": "Funciones administrativas",
         "type": "textarea",
-        "default": "Dashboard con indicadores; gestión de productos y existencias; pedidos y actualización de estados; consulta de clientes e historial de ingresos de mercadería."
+        "default": "Dashboard, productos y pedidos; control de vencimiento por producto; movimientos de inventario, auditoría y reportes exportables. El rol ventas registra pedidos y consulta clientes sin acceder a las funciones administrativas."
       },
       {
         "key": "status.tests",

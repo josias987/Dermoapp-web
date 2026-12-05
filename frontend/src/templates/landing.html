@@ -98,8 +98,8 @@
         <div class="container">
           <div class="section-heading section-heading-center">
             <p class="eyebrow" data-cms-text="features.eyebrow">02 — Funcionalidades</p>
-            <h2 data-cms-text="features.title">Dos roles. Un mismo proceso.</h2>
-            <p data-cms-text="features.description">La aplicación organiza la experiencia según las tareas del cliente y del administrador.</p>
+            <h2 data-cms-text="features.title">Tres roles. Un mismo proceso.</h2>
+            <p data-cms-text="features.description">La aplicación organiza las tareas de clientes, ventas y administración con permisos distintos.</p>
           </div>
 
           <div class="role-grid">
@@ -128,6 +128,28 @@
               </ul>
               <div class="role-foot"><span class="status-dot"></span> <span data-cms-text="features.admin.foot">Resumen · Productos · Pedidos · Ingresos</span></div>
             </article>
+
+            <article class="role-card role-sales" data-reveal>
+              <div class="role-top"><span class="role-icon">＋</span><span class="role-label">03 / ATENCIÓN DE VENTAS</span></div>
+              <h3>Para el personal de ventas</h3>
+              <p>Registrar y atender pedidos con acceso limitado a las funciones de operación diaria.</p>
+              <ul class="feature-list">
+                <li><span>01</span> <span>Registrar pedidos para compras presenciales o recibidas por WhatsApp</span></li>
+                <li><span>02</span> <span>Elegir productos desde el catálogo y definir cantidades</span></li>
+                <li><span>03</span> <span>Consultar y dar seguimiento a pedidos y clientes</span></li>
+                <li><span>04</span> <span>Sin acceso a inventario, reportes, auditoría ni administración de usuarios</span></li>
+              </ul>
+              <div class="role-foot"><span class="status-dot"></span> Pedidos · Registrar pedido · Clientes</div>
+            </article>
+          </div>
+
+          <div class="capability-grid" aria-label="Mejoras recientes de la aplicación">
+            <article class="capability-card" data-reveal><span class="capability-icon">⌕</span><span class="preview-tag">REGISTRO DE PEDIDOS</span><h3>Catálogo con búsqueda</h3><p>Al registrar un pedido se puede buscar por nombre, filtrar por categoría, elegir productos y cantidades y revisar el resumen antes de guardar.</p></article>
+            <article class="capability-card" data-reveal><span class="capability-icon">⌖</span><span class="preview-tag">ENTREGA</span><h3>Punto marcado en el mapa</h3><p>El personal puede seleccionar en el mapa la ubicación de entrega y conservar una referencia para coordinar el pedido.</p></article>
+            <article class="capability-card" data-reveal><span class="capability-icon">◷</span><span class="preview-tag">INVENTARIO · ADMIN</span><h3>Vencimiento por producto</h3><p>La administración puede registrar la fecha de vencimiento de cada producto y revisar filtros de próximos a vencer o vencidos. Las fechas deben ingresarse para activar esos avisos.</p></article>
+            <article class="capability-card" data-reveal><span class="capability-icon">↕</span><span class="preview-tag">TRAZABILIDAD</span><h3>Movimientos y auditoría</h3><p>El historial ayuda a revisar entradas, ventas y ajustes de stock; la auditoría muestra acciones administrativas y sus fechas.</p></article>
+            <article class="capability-card" data-reveal><span class="capability-icon">▤</span><span class="preview-tag">REPORTES</span><h3>Filtros y exportación</h3><p>Consultar pedidos y ventas por fechas, estado, producto u origen y exportar el resumen en CSV.</p></article>
+            <article class="capability-card" data-reveal><span class="capability-icon">✓</span><span class="preview-tag">ESTADOS DE LA APP</span><h3>Mensajes y confirmaciones</h3><p>La interfaz comunica cargas, listas vacías y errores, y confirma acciones como cancelar un pedido o actualizar existencias.</p></article>
           </div>
 
           <div class="process-band" data-reveal>
@@ -224,11 +246,27 @@
                 <a class="preview-image" href="/galeria#inventario" aria-label="Ver captura del inventario en la galería"><img src="/assets/inventario-admin.png" data-cms-image="image.inventory" alt="Panel de inventario con productos de demostración" loading="lazy" /></a>
                 <div class="preview-copy"><span class="preview-tag">06 · INVENTARIO</span><h3>Stock por revisar</h3><p>Productos bajos o agotados destacados.</p></div>
               </article>
+              <article class="gallery-preview">
+                <a class="preview-image" href="/galeria#pedido-catalogo" aria-label="Ver selección de productos al registrar un pedido"><img src="/assets/pedido-catalogo-admin.jpg" data-cms-image="image.order-catalog" alt="Selección de productos y cantidades para un pedido" loading="lazy" /></a>
+                <div class="preview-copy"><span class="preview-tag">07 · VENTAS</span><h3>Pedido desde el catálogo</h3><p>Búsqueda y cantidades antes de revisar el pedido.</p></div>
+              </article>
+              <article class="gallery-preview">
+                <a class="preview-image" href="/galeria#movimientos" aria-label="Ver historial de movimientos de inventario"><img src="/assets/inventario-movimientos.jpg" data-cms-image="image.movements" alt="Historial de movimientos de inventario" loading="lazy" /></a>
+                <div class="preview-copy"><span class="preview-tag">08 · INVENTARIO</span><h3>Movimientos registrados</h3><p>Tipo, cantidad, motivo y responsable.</p></div>
+              </article>
+              <article class="gallery-preview">
+                <a class="preview-image" href="/galeria#auditoria" aria-label="Ver módulo de auditoría"><img src="/assets/auditoria-admin.jpg" data-cms-image="image.audit" alt="Auditoría de acciones administrativas" loading="lazy" /></a>
+                <div class="preview-copy"><span class="preview-tag">09 · AUDITORÍA</span><h3>Acciones administrativas</h3><p>Registro de acciones y fechas.</p></div>
+              </article>
+              <article class="gallery-preview">
+                <a class="preview-image" href="/galeria#reportes" aria-label="Ver filtros y exportación de reportes"><img src="/assets/reportes-admin.jpg" data-cms-image="image.reports" alt="Filtros de reportes y exportación CSV" loading="lazy" /></a>
+                <div class="preview-copy"><span class="preview-tag">10 · REPORTES</span><h3>Consulta y exportación</h3><p>Filtros y resumen descargable en CSV.</p></div>
+              </article>
             </div>
             <p class="carousel-hint"><span aria-hidden="true">↔</span> Desliza o usa las flechas para recorrer las pantallas</p>
           </div>
           <div class="gallery-action"><a class="button button-outline" href="/galeria">Ver todas las capturas <span aria-hidden="true">→</span></a></div>
-          <p class="evidence-warning"><span>!</span> <span data-cms-text="gallery.note">La galería incluye los módulos de cliente y administración; los identificadores personales y la dirección se sustituyeron por valores genéricos.</span></p>
+          <p class="evidence-warning"><span>!</span> <span data-cms-text="gallery.note">La galería incluye pantallas de cliente, ventas y administración. Los datos personales visibles se reemplazaron por valores de demostración. Las fechas de vencimiento requieren registro por el administrador.</span></p>
         </div>
       </section>
 
@@ -259,7 +297,7 @@
           </div>
           <div class="project-status-grid">
               <article class="project-status-card status-implemented" data-reveal><div class="status-card-top"><span>01 · IMPLEMENTADO</span><i>✓</i></div><h3>Experiencia del cliente</h3><p data-cms-text="status.client">Registro e inicio de sesión; catálogo con búsqueda y categorías; carrito; selección de delivery o recojo; mapa para marcar el punto; pedidos; perfil editable, cambio de correo y contraseña, y foto de perfil.</p></article>
-              <article class="project-status-card status-implemented" data-reveal><div class="status-card-top"><span>02 · IMPLEMENTADO</span><i>✓</i></div><h3>Herramientas administrativas</h3><p data-cms-text="status.admin">Dashboard con indicadores; gestión de productos y existencias; pedidos y actualización de estados; consulta de clientes e historial de ingresos de mercadería.</p></article>
+              <article class="project-status-card status-implemented" data-reveal><div class="status-card-top"><span>02 · IMPLEMENTADO</span><i>✓</i></div><h3>Herramientas administrativas</h3><p data-cms-text="status.admin">Dashboard, productos y pedidos; control de vencimiento por producto; movimientos de inventario, auditoría y reportes exportables. El rol ventas registra pedidos y consulta clientes sin acceder a las funciones administrativas.</p></article>
               <article class="project-status-card status-tested" data-reveal><div class="status-card-top"><span>03 · PRUEBAS APROBADAS</span><i>✓</i></div><h3>Pruebas no funcionales</h3><p data-cms-text="status.tests">El equipo completó las verificaciones previstas y reporta que la app respondió correctamente en estos escenarios:</p><ul class="test-checks"><li>Rotación</li><li>Conectividad</li><li>Tamaños de pantalla</li><li>Permisos</li><li>Instalación limpia</li><li>Carga y fluidez</li></ul><small class="test-note">Google OAuth continúa en modo de prueba.</small></article>
               <article class="project-status-card status-next" data-reveal><div class="status-card-top"><span>04 · SIGUIENTE ALCANCE</span><i>i</i></div><h3>Funciones no incluidas</h3><p data-cms-text="status.scope">No hay cobro integrado con tarjeta, emisión de comprobantes electrónicos, conexión con ERP/SUNAT ni cobertura geográfica configurada. El ahorro de tiempo y la reducción de errores tampoco se han medido con la empresa.</p></article>
           </div>
